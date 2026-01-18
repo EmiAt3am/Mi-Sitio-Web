@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Accesibilidad Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><i class="fa-solid fa-universal-access"></i> Accesibilidad Web</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="que-es.html"><i class="fas fa-question-circle"></i> ¿Qué es?</a></li>
+                        <li class="nav-item"><a class="nav-link" href="importancia.html"><i class="fas fa-star"></i> Importancia</a></li>
+                        <li class="nav-item"><a class="nav-link" href="practicas.html"><i class="fas fa-check-circle"></i> Buenas Prácticas</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                    </ul>
+                    <button id="btn-tema" class="btn btn-outline-dark border-0 ms-2 rounded-circle" onclick="cambiarTema()"><i class="fas fa-moon"></i></button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-4">
+        <section>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow-lg border-0">
+                        <div class="card-body p-5">
+                            <h2 class="text-center mb-3">Sugerencias de Accesibilidad</h2>
+                            <p class="text-center mb-4 text-muted">¿Encontraste algún error? Llena el formulario.</p>
+
+                            <form action="#" method="post" class="needs-validation" novalidate>
+                                <fieldset class="mb-4">
+                                    <legend class="h5 mb-3 border-bottom pb-2"><i class="fa-solid fa-message me-2"></i> Datos de Contacto</legend>
+                                    <div class="mb-3">
+                                        <label for="nombre" class="form-label">Nombre completo:</label>
+                                        <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre aquí" required>
+                                        <div class="invalid-feedback">Por favor ingresa tu nombre.</div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <!-- TOOLTIP 1 -->
+                                        <label for="email" class="form-label">
+                                            Correo electrónico: 
+                                            <span class="text-muted ms-1" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-title="No compartiremos tu correo con nadie.">
+                                                <i class="fas fa-info-circle"></i>
+                                            </span>
+                                        </label>
+                                        <input type="email" class="form-control" id="email" name="email" placeholder="ejemplo@correo.com" required>
+                                        <div class="invalid-feedback">Ingresa un correo válido.</div>
+                                    </div>
+                                </fieldset>
+                                <fieldset>
+                                    <legend class="h5 mb-3 border-bottom pb-2"><i class="fa-solid fa-pen me-2"></i> Tu Sugerencia</legend>
+                                    <div class="mb-3">
+                                        <label for="tipo" class="form-label">Tipo de sugerencia:</label>
+                                        <select id="tipo" name="tipo" class="form-select" required>
+                                            <option value="" selected disabled>Selecciona una opción...</option>
+                                            <option value="contraste">Problema de Contraste</option>
+                                            <option value="navegacion">Problema de Navegación</option>
+                                            <option value="contenido">Error en el Contenido</option>
+                                            <option value="otro">Otro</option>
+                                        </select>
+                                        <div class="invalid-feedback">Selecciona un tipo de sugerencia.</div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <!-- TOOLTIP  -->
+                                        <label for="mensaje" class="form-label">
+                                            Detalles:
+                                            <span class="text-muted ms-1" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-title="Sé específico para poder ayudarte mejor.">
+                                                <i class="fas fa-question-circle"></i>
+                                            </span>
+                                        </label>
+                                        <textarea id="mensaje" name="mensaje" class="form-control" rows="5" placeholder="Describe tu sugerencia..." required></textarea>
+                                        <div class="invalid-feedback">El mensaje no puede estar vacío.</div>
+                                    </div>
+                                </fieldset>
+                                <div class="d-grid gap-2 mt-4">
+                                    <button type="submit" class="btn btn-pastel btn-lg" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Haz clic para enviar tus datos">
+                                        Enviar Sugerencia <i class="fas fa-paper-plane ms-2"></i>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="text-center py-4 border-top mt-auto" style="background-color: rgba(255,255,255,0.5);">
+        <div class="container"><p class="mb-0 text-muted">© 2025 - Diseño Accesible</p></div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

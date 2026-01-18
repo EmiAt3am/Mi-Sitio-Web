@@ -1,0 +1,138 @@
+/* --- ESTILOS PERSONALIZADOS Y PALETA PASTEL --- */
+:root {
+    --pastel-purple: #E6E6FA; 
+    --pastel-pink: #FFD1DC;   
+    --pastel-blue: #D6EAF8;   
+    --pastel-mint: #D5F5E3;   
+    --pastel-dark: #6C5B7B;   
+    --bg-light: #FDFBF7;      
+    --card-shadow: 0 4px 15px rgba(108, 91, 123, 0.1);
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--pastel-dark);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Títulos */
+h1, h2, h3 {
+    font-weight: 700;
+    color: #534360;
+}
+
+/* Navbar */
+.navbar-custom {
+    background-color: var(--pastel-pink);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.navbar-brand {
+    font-weight: 700;
+    color: #534360 !important;
+}
+.nav-link {
+    color: #534360 !important;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+.nav-link:hover, .nav-link.active {
+    color: #fff !important;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+}
+.nav-link i {
+    margin-right: 5px;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 20px;
+    background-color: #fff;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin-bottom: 20px;
+}
+.card:hover { transform: translateY(-5px); }
+
+.card-header-pastel {
+    background-color: var(--pastel-blue);
+    border-radius: 20px 20px 0 0 !important;
+    border-bottom: none;
+    font-weight: 700;
+}
+
+/* Botones */
+.btn-pastel {
+    background-color: var(--pastel-purple);
+    color: #534360;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+.btn-pastel:hover {
+    background-color: #d1d1f0;
+    color: #3e3249;
+    transform: scale(1.05);
+}
+
+/* Imagenes */
+.img-principal {
+    border-radius: 20px;
+    border: 5px solid white;
+    box-shadow: var(--card-shadow);
+}
+.card-img-top-custom {
+    width: 100%; height: 200px; object-fit: cover;
+    border-radius: 20px;
+    background-color: #eee;
+}
+
+/* Listas y Tablas */
+.lista-estilizada li {
+    background: #fff; padding: 10px; margin-bottom: 10px;
+    border-radius: 10px; list-style: none;
+    display: flex; align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.lista-estilizada li i { margin-right: 15px; color: #ff9fb4; }
+
+.table-custom { margin-bottom: 0; }
+.table-custom thead { background-color: var(--pastel-mint); }
+.table-custom th { color: #4a6c57; border: none; }
+.table-custom td { vertical-align: middle; }
+
+/* --- MODO OSCURO --- */
+body.tema-oscuro { background-color: #2c2c2c; color: #e0e0e0; }
+body.tema-oscuro h1, body.tema-oscuro h2, body.tema-oscuro h3,
+body.tema-oscuro p, body.tema-oscuro strong, body.tema-oscuro li {
+    color: #f0f0f0;
+}
+
+body.tema-oscuro .navbar-custom { background-color: #4a3b52; }
+body.tema-oscuro .nav-link { color: #e0e0e0 !important; }
+body.tema-oscuro .nav-link:hover, body.tema-oscuro .nav-link.active {
+    background-color: rgba(255,255,255,0.1);
+}
+
+body.tema-oscuro .card { background-color: #383838; color: #f0f0f0; }
+body.tema-oscuro .lista-estilizada li { background-color: #383838; color: #fff; }
+
+body.tema-oscuro .table-custom { color: #fff; }
+body.tema-oscuro .table-custom thead { background-color: #4a6c57; color: white; }
+body.tema-oscuro .table-custom td { color: #f0f0f0; border-color: #555; background-color: transparent; }
+
+
+body.tema-oscuro .alert-light { background-color: #383838; border-color: #555; color: #f0f0f0; }
+
+/* Ajuste formularios modo oscuro */
+body.tema-oscuro .form-control, body.tema-oscuro .form-select {
+    background-color: #444; border-color: #555; color: #fff;
+}
+body.tema-oscuro .form-control::placeholder { color: #bbb; }

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Importancia | Accesibilidad Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><i class="fa-solid fa-universal-access"></i> Accesibilidad Web</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="que-es.html"><i class="fas fa-question-circle"></i> ¿Qué es?</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="importancia.html"><i class="fas fa-star"></i> Importancia</a></li>
+                        <li class="nav-item"><a class="nav-link" href="practicas.html"><i class="fas fa-check-circle"></i> Buenas Prácticas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                    </ul>
+                    <button id="btn-tema" class="btn btn-outline-dark border-0 ms-2 rounded-circle" onclick="cambiarTema()"><i class="fas fa-moon"></i></button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-4">
+        <section>
+            <h2 class="text-center mb-5">¿Por qué es importante? ₍ꕤᐢ..ᐢ₎</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <article class="card h-100 text-center">
+                        <div class="card-header card-header-pastel py-3"><i class="fas fa-balance-scale fa-2x text-white"></i></div>
+                        <div class="card-body">
+                            <h3 class="h5 card-title mt-2">1. Derecho Humano</h3>
+                            <p class="card-text">El acceso a la información y comunicación es un derecho básico.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="card h-100 text-center">
+                        <div class="card-header card-header-pastel py-3" style="background-color: var(--pastel-pink);"><i class="fas fa-chart-line fa-2x text-white"></i></div>
+                        <div class="card-body">
+                            <h3 class="h5 card-title mt-2">2. Beneficio Comercial</h3>
+                            <p class="card-text">Si tu sitio es accesible, más personas pueden comprar tus productos.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="card h-100 text-center">
+                        <div class="card-header card-header-pastel py-3" style="background-color: var(--pastel-mint);"><i class="fas fa-gavel fa-2x text-white"></i></div>
+                        <div class="card-body">
+                            <h3 class="h5 card-title mt-2">3. Requerimiento Legal</h3>
+                            <p class="card-text">En muchos países existen leyes que obligan a cumplir con estándares WCAG.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="text-center py-4 border-top mt-auto" style="background-color: rgba(255,255,255,0.5);">
+        <div class="container"><p class="mb-0 text-muted">© 2025 - Diseño Accesible</p></div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
